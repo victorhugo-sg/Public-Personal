@@ -1,0 +1,27 @@
+{
+  "conversation_count": 4354,
+  "conversation_index": "chatgpt-history/conversation_index.jsonl.gz",
+  "database": "chatgpt-history/index.sqlite",
+  "excluded_export_files": [
+    "chat.html",
+    "conversation_asset_file_names.json",
+    "export_manifest.json",
+    "library_files.json",
+    "message_feedback.json",
+    "user.json",
+    "user_settings.json",
+    "file-*.dat"
+  ],
+  "generated_at": "2026-07-03T22:34:55+00:00",
+  "message_count": 42855,
+  "redactions": {
+    "aws_access_key_id": 50,
+    "bearer_token": 2,
+    "env_secret_assignment": 108,
+    "jwt": 2
+  },
+  "source_conversation_bytes": 143533501,
+  "source_conversation_files": 44,
+  "source_directory": "/Users/victorhugo/Downloads/ad809d015cabe19f035e539f7cd17f218db8b404caaafb404e2df053906892df-2026-07-02-23-26-32-cfa636fe49304e49919faf2e174ed10c",
+  "source_fingerprint": "85965b2396173ad8404b40bed17cfc86e3b9d813a1d58ad0c3a55b665a0ffb12"
+}
