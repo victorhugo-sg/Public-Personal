@@ -1,0 +1,14 @@
+---
+description: Treat commit requests as commit and push in this repository
+alwaysApply: true
+---
+
+# Commit Requests
+
+In this repository, when Victor asks to "commit" changes, interpret that as:
+
+1. Commit the relevant changes locally after the normal git safety review.
+2. Push the resulting commit to GitHub using the tracked remote branch.
+3. If the branch has no upstream, push with `git push -u origin HEAD`.
+
+Do not push if Victor explicitly says not to push, asks for a local-only commit, or if the push would require destructive/force behavior.
